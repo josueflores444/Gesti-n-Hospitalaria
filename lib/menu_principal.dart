@@ -4,6 +4,8 @@ import 'formulario_medicos.dart';
 import 'formulario_citas.dart';
 import 'listado_citas.dart';
 import 'informacion.dart';
+import 'formulario_habitaciones.dart';
+import 'listado_habitaciones.dart';
 
 class MenuPrincipal extends StatelessWidget {
   const MenuPrincipal({super.key});
@@ -41,9 +43,21 @@ class MenuPrincipal extends StatelessWidget {
             ),
             _crearBotonMenu(
               context,
+              'Registro de Habitaciones',
+              Icons.hotel,
+              const FormularioHabitaciones(),
+            ),
+            _crearBotonMenu(
+              context,
               'Listado de Citas',
               Icons.list_alt,
               const ListadoCitas(),
+            ),
+            _crearBotonMenu(
+              context,
+              'Listado de Habitaciones',
+              Icons.list,
+              const ListadoHabitaciones(),
             ),
             _crearBotonMenu(
               context,

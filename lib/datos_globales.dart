@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+List<Map<String, String>> habitaciones = [];
 List<Map<String, String>> pacientes = [];
 List<Map<String, String>> medicos = [];
 List<Map<String, String>> citas = [];
